@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/vstore/static/css/main.7ecb93a6.css",
+    "main.js": "/vstore/static/js/main.c4e6e6f4.js",
+    "index.html": "/vstore/index.html",
+    "main.7ecb93a6.css.map": "/vstore/static/css/main.7ecb93a6.css.map",
+    "main.c4e6e6f4.js.map": "/vstore/static/js/main.c4e6e6f4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7ecb93a6.css",
+    "static/js/main.c4e6e6f4.js"
+  ]
+}
